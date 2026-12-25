@@ -1,162 +1,79 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/jBOOXxSJfG8kqMxT11/giphy.gif?cid=ecf05e474d53ovlb5aakv7fssm5ckbj4gq6zkwwx64sa19s8&ep=v1_gifs_search&rid=giphy.gif&ct=g"  />
-</div>
-
-###
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/shubham1503/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <!-- <a href="https://x.com/tomk_n_d_n" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  </a> -->
-  <!-- <a href="https://www.facebook.com/kundan.tamsoy/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="facebook logo"  />
-  </a> -->
-  <a href="mailto:shubhamrathod0015@@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-  <a href="https://www.instagram.com/shubham_rathod015/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  <!-- </a>
-  <a href="https://t.me/@Tomkndn" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="telegram logo"  />
-  </a> -->
-  <a href="https://discord.gg/shubhamrathod0015" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  </a>
-</div>
-
-###
-
-<!-- <p align="center"> <img src="https://komarev.com/ghpvc/?username=tomkndn&label=Profile%20views&color=0e75b6&style=flat" alt="tomkndn" /> </p> -->
-
-###
+<p align="center">
+  <img height="150" src="https://media.giphy.com/media/jBOOXxSJfG8kqMxT11/giphy.gif?cid=ecf05e474d53ovlb5aakv7fssm5ckbj4gq6zkwwx64sa19s8&ep=v1_gifs_search&rid=giphy.gif&ct=g" alt="Developer relaxing at his desk" />
+</p>
 
 <h1 align="center">Hi 👋, I'm Shubham Rathod</h1>
+<h3 align="center">Full Stack Developer · TypeScript · Node.js · React · AWS</h3>
 
-###
+<p align="center">
+  <a href="https://www.linkedin.com/in/shubham1503/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:shubhamrathod0015@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
-<details><summary><b>Github Trophies 🪶</b></summary><br>
+---
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shubhamrathod0015" alt="shubhamrathod0015" /></a> </p>
-</details>
+## 👨‍💻 About Me
 
-<h3 align="left">👩‍💻  About Me : A passionate Full Stack developer from India</h3>
+Full Stack Developer (SDE-1) at **Wysbryx Technologies** with 1+ years of experience, internships included, building web applications. I work mainly on **multi-tenant SaaS**, from database design and REST APIs to the React screens on top.
 
-###
+- 🔭 Building HRMS features with Fastify, PostgreSQL, React and AWS Lambda
+- 🎓 Master of Computer Application, MES IMCC (SPPU), 2023 – 2025
+- 🤝 Open to collaborating on React, Next.js and Node.js projects
+- 📍 Pune, India
 
-<p align="left">👋 Computer Science Post Graduate and Open Source Enthusiast<br><br>- 👨‍💻 All of my projects are available at my <a href="#">Portfolio</a><br>- 🌱 My tech stack includes MERN and Nextjs<br>- 📫 How to reach me <a href="mailto:shubhamrathod0015@@gmail.com">shubhamrathod0015@gmail.com</a><br>- 💞️ I’m looking to collaborate on React and Nextjs projects<br>- 🏆 Proudly secured a commendable rank on the GSSoC '24 leaderboard</p>
+## 💼 Experience
 
-###
+**Full Stack Developer (SDE-1)** · Wysbryx Technologies · *Aug 2025 – Present*
+- Delivered an HRMS hiring module end to end, with role-based authorization and audit logging
+- Integrated a third-party Applicant Tracking System (ATS)
+- Wrote PostgreSQL migrations and normalized the data model of a feedback feature
 
-<h3 align="left">💻 Languages :</h3>
+**Frontend Developer Intern** · Montezuma Pvt. Ltd. · *May 2025 – Jul 2025*
+- Built the UI for two public-facing municipal dashboards (NMMC, PCMC) with React
 
-###
+**Software Developer Intern** · Indicus Software Pvt. Ltd. · *Oct 2024 – Nov 2024*
+- Built Node.js data-collection services and React components for a data-visualization dashboard
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://logospng.org/download/css-3/logo-css-3-2048.png" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain-wordmark.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=redux" height="40" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=prisma" height="40" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  /> -->
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  /> -->
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-</div>
+## 🚀 Featured Projects
 
-###
+| Project | Description | Tech | Link |
+|---|---|---|---|
+| **Snehfresh Food Products** | Website for a B2B supplier of bulk fruit, vegetable and spice powders | Next.js, Netlify | [Live](https://snehfresh.netlify.app/) |
+| **HireCast** | Video interview platform with screen sharing, session recording and role-based access | Next.js, TypeScript, Convex, Clerk, WebRTC | [Live](https://hire-cast-2xd4.vercel.app/) |
 
-<h3 align="left">🛠 Tools</h3>
+## 🛠️ Tech Stack
 
-###
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=ts,js,java" height="40" alt="TypeScript, JavaScript, Java" />
 
-<div align="left">
-  <img src="https://www.pngplay.com/wp-content/uploads/3/Amazon-Web-Services-AWS-Logo-Transparent-PNG.png" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain-wordmark.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/cloudflare/F38020" height="40" alt="cloudflare logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/git/F05032" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" height="40" alt="fedora logo"  />
-</div>
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind" height="40" alt="React, Next.js, Redux, Tailwind CSS" />
 
-<br>
+**Backend & Databases**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb" height="40" alt="Node.js, Express, PostgreSQL, MongoDB" />
 
-<details>	
- <summary><b>GSSOC(24) Badges 🪶</b></summary><br>
-<div style='display:flex; align-items:center; gap: 10px;' ><a href="https://gssoc.girlscript.tech/leaderboard">
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/Postman%20White.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/1.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/2.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/3.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/4.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/5.png" width="100px" height="100px" /></a>
-</div>
-</details>
+**Cloud, DevOps & Tools**<br>
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,postman,vitest,jest" height="40" alt="AWS, Docker, GitHub Actions, Git, Postman, Vitest, Jest" />
 
+**Also:** SQL · Fastify · Drizzle ORM · TanStack Query · Serverless Framework · REST APIs
 
-###
+## 🏆 Achievements & Certifications
 
-<h3 align="left">🔥   My Stats :</h3>
+- GirlScript Summer of Code (GSSoC) 2024, ranked on the leaderboard
+- IBM (Coursera): Web Development, JavaScript, Microservices Architectures (Feb 2024)
 
-###
+## 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://camo.githubusercontent.com/c15edf4081abd639a73dc18c9d14c882ee774adaabc085e7b5cc0b2d45d90e38/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4c6d4e77724268656a6b4b394546503530342f67697068792e676966" height="220" alt="streak graph"  />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shubhamrathod0015&theme=tokyonight" height="165" alt="GitHub streak stats" />
+</p>
 
-###
+## 🐍 GitHub Contribution Graph
 
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shubhamrathod0015&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamrathod0015&layout=compact&theme=dracula&langs_count=6" height="150" alt="languages graph"  />
-</div> -->
-
-###
-
-<img src="https://raw.githubusercontent.com/shubhamrathod0015/shubhamrathod0015/output/snake.svg" alt="Snake animation" />
-
-###
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shubhamrathod0015/shubhamrathod0015/output/snake.svg" alt="Contribution snake animation" />
+</p>
